@@ -1,0 +1,361 @@
+{
+  "comparison": [
+    {
+      "task": 1,
+      "task_name": "Disaster detection",
+      "baseline_accuracy": 0.8810020876826722,
+      "bilstm_accuracy": 0.8752360939979553,
+      "accuracy_delta": -0.005765993684716864,
+      "baseline_f1_macro": 0.8792841108082041,
+      "bilstm_f1_macro": 0.8741744032836536,
+      "f1_macro_delta": -0.005109707524550533,
+      "baseline_f1_weighted": 0.8813327982310073,
+      "bilstm_f1_weighted": 0.8758186651598052,
+      "baseline_n_test": 10059,
+      "bilstm_n_test": 10059
+    },
+    {
+      "task": 2,
+      "task_name": "Disaster type",
+      "baseline_accuracy": 0.9547511312217195,
+      "bilstm_accuracy": 0.9543740749359131,
+      "accuracy_delta": -0.0003770562858064208,
+      "baseline_f1_macro": 0.9560246784415073,
+      "bilstm_f1_macro": 0.9553562030903139,
+      "f1_macro_delta": -0.0006684753511934094,
+      "baseline_f1_weighted": 0.954746427697091,
+      "bilstm_f1_weighted": 0.954284685355483,
+      "baseline_n_test": 5304,
+      "bilstm_n_test": 5304
+    },
+    {
+      "task": 3,
+      "task_name": "Humanitarian support",
+      "baseline_accuracy": 0.8797901459854015,
+      "bilstm_accuracy": 0.864051103591919,
+      "accuracy_delta": -0.01573904239348256,
+      "baseline_f1_macro": 0.8642485095506339,
+      "bilstm_f1_macro": 0.8447994988578025,
+      "f1_macro_delta": -0.019449010692831448,
+      "baseline_f1_weighted": 0.8804125474273972,
+      "bilstm_f1_weighted": 0.8651635998412697,
+      "baseline_n_test": 4384,
+      "bilstm_n_test": 4384
+    }
+  ],
+  "cascade": [
+    {
+      "model_type": "baseline",
+      "n_samples": 4384,
+      "task1_accuracy_all_disasters": 0.9365875912408759,
+      "task2_accuracy_given_reached": 0.9987822698490014,
+      "task3_accuracy_given_reached": 0.9010480136485498,
+      "end_to_end_accuracy": 0.843065693430657,
+      "reached_task2_rate": 0.9365875912408759,
+      "reached_task3_rate": 0.9359032846715328,
+      "false_non_disaster_rate": 0.06341240875912409,
+      "review_suggested_rate": 0.239507299270073,
+      "task2_confusion_matrix": [
+        [
+          1402,
+          1
+        ],
+        [
+          1,
+          2699
+        ]
+      ],
+      "task3_confusion_matrix": [
+        [
+          1609,
+          95,
+          26,
+          48,
+          38
+        ],
+        [
+          44,
+          712,
+          9,
+          19,
+          10
+        ],
+        [
+          13,
+          9,
+          648,
+          10,
+          8
+        ],
+        [
+          22,
+          9,
+          11,
+          504,
+          10
+        ],
+        [
+          8,
+          5,
+          2,
+          10,
+          224
+        ]
+      ],
+      "task2_top_confusions": [
+        {
+          "true": "Earthquake",
+          "predicted": "Non-disaster",
+          "count": 3
+        },
+        {
+          "true": "Flood",
+          "predicted": "Earthquake",
+          "count": 1
+        },
+        {
+          "true": "Earthquake",
+          "predicted": "Flood",
+          "count": 1
+        }
+      ],
+      "task3_top_confusions": [
+        {
+          "true": "Other useful information",
+          "predicted": "Donations and volunteering",
+          "count": 95
+        },
+        {
+          "true": "Other useful information",
+          "predicted": "Food and Medicine",
+          "count": 48
+        },
+        {
+          "true": "Donations and volunteering",
+          "predicted": "Other useful information",
+          "count": 44
+        },
+        {
+          "true": "Other useful information",
+          "predicted": "Infrastructure and utilities",
+          "count": 38
+        },
+        {
+          "true": "Other useful information",
+          "predicted": "Sympathy and support",
+          "count": 26
+        }
+      ],
+      "task1_error_samples": [
+        {
+          "text": " putrajaya move bring malaysian back nepal today bernama",
+          "true": "Disaster",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": " least  portuguese identified nepal",
+          "true": "Disaster",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": "may god bless chandigarh sector 22 42",
+          "true": "Disaster",
+          "predicted": "Non-disaster"
+        }
+      ],
+      "task2_error_samples": [
+        {
+          "text": "this upsetting",
+          "true": "Earthquake",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": "nepalquakerelief uberaid  arriving now",
+          "true": "Earthquake",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": "stay strong assam brahm",
+          "true": "Flood",
+          "predicted": "Earthquake"
+        }
+      ],
+      "task3_error_samples": [
+        {
+          "text": " nepal  race time save people largest earthquake  year",
+          "true": "Sympathy and support",
+          "predicted": "Food and Medicine"
+        },
+        {
+          "text": "very disturbing rising number nepal earthquake",
+          "true": "Sympathy and support",
+          "predicted": "Other useful information"
+        },
+        {
+          "text": "devastating loss human life nepal earthquake",
+          "true": "Other useful information",
+          "predicted": "Infrastructure and utilities"
+        }
+      ]
+    },
+    {
+      "model_type": "bilstm",
+      "n_samples": 4384,
+      "task1_accuracy_all_disasters": 0.906478102189781,
+      "task2_accuracy_given_reached": 0.9979869149471565,
+      "task3_accuracy_given_reached": 0.9032745591939546,
+      "end_to_end_accuracy": 0.8170620437956204,
+      "reached_task2_rate": 0.906478102189781,
+      "reached_task3_rate": 0.905565693430657,
+      "false_non_disaster_rate": 0.09352189781021898,
+      "review_suggested_rate": 0.17769160583941607,
+      "task2_confusion_matrix": [
+        [
+          1400,
+          2
+        ],
+        [
+          2,
+          2566
+        ]
+      ],
+      "task3_confusion_matrix": [
+        [
+          1558,
+          60,
+          42,
+          53,
+          40
+        ],
+        [
+          34,
+          688,
+          15,
+          26,
+          10
+        ],
+        [
+          7,
+          1,
+          621,
+          11,
+          10
+        ],
+        [
+          12,
+          4,
+          20,
+          503,
+          11
+        ],
+        [
+          9,
+          1,
+          3,
+          15,
+          216
+        ]
+      ],
+      "task2_top_confusions": [
+        {
+          "true": "Earthquake",
+          "predicted": "Non-disaster",
+          "count": 4
+        },
+        {
+          "true": "Flood",
+          "predicted": "Earthquake",
+          "count": 2
+        },
+        {
+          "true": "Earthquake",
+          "predicted": "Flood",
+          "count": 2
+        }
+      ],
+      "task3_top_confusions": [
+        {
+          "true": "Other useful information",
+          "predicted": "Donations and volunteering",
+          "count": 60
+        },
+        {
+          "true": "Other useful information",
+          "predicted": "Food and Medicine",
+          "count": 53
+        },
+        {
+          "true": "Other useful information",
+          "predicted": "Sympathy and support",
+          "count": 42
+        },
+        {
+          "true": "Other useful information",
+          "predicted": "Infrastructure and utilities",
+          "count": 40
+        },
+        {
+          "true": "Donations and volunteering",
+          "predicted": "Other useful information",
+          "count": 34
+        }
+      ],
+      "task1_error_samples": [
+        {
+          "text": "statement  agency international development nepal quake",
+          "true": "Disaster",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": " putrajaya move bring malaysian back nepal today bernama",
+          "true": "Disaster",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": " total team readied deployment mea nepal earthquake pictwitercomnmno7r chr 4til back sleeper awaken godplan like tragedy",
+          "true": "Disaster",
+          "predicted": "Non-disaster"
+        }
+      ],
+      "task2_error_samples": [
+        {
+          "text": "school college closed mayur vihar delhi tomorrow after ear",
+          "true": "Earthquake",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": "there  page share news photo request video sankhu please like share",
+          "true": "Earthquake",
+          "predicted": "Non-disaster"
+        },
+        {
+          "text": "live ghaziabad uttar pradesh water ent",
+          "true": "Flood",
+          "predicted": "Earthquake"
+        }
+      ],
+      "task3_error_samples": [
+        {
+          "text": " nepal  race time save people largest earthquake  year",
+          "true": "Sympathy and support",
+          "predicted": "Food and Medicine"
+        },
+        {
+          "text": " all member exchange participant safe nepal earthquake you donate charity",
+          "true": "Donations and volunteering",
+          "predicted": "Other useful information"
+        },
+        {
+          "text": "devastating loss human life nepal earthquake",
+          "true": "Other useful information",
+          "predicted": "Sympathy and support"
+        }
+      ]
+    }
+  ],
+  "evaluation_settings": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "review_threshold": 0.7
+  }
+}

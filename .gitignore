@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb.checkpoints
+
+# Environment
+.env
+.venv
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (large files - not committed)
+data/*
+!data/README.md
+dataset/
+*.zip
+*.csv
+
+# Trained model binaries (not committed)
+*.pkl
+*.joblib
+*.h5
+*.keras
+models/*
+!models/README.md
+!models/baseline_*_metrics.json
+!models/bilstm_*_metrics.json
+
+# Results: keep metrics and figures, ignore bulky/untracked artifacts
+results/*
+!results/figures/
+!results/figures/*.png
+!results/*.json
+!results/*.md
+*.jpg
+*.pdf
+
+# Logs
+*.log
+logs/
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary
+tmp/
+temp/
+*.tmp

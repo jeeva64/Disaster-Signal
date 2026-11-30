@@ -1,0 +1,195 @@
+{
+  "1": {
+    "accuracy": 0.8752360939979553,
+    "precision_macro": 0.8729282660601183,
+    "precision_weighted": 0.8808479791067444,
+    "recall_macro": 0.879977388573967,
+    "recall_weighted": 0.8752361069688835,
+    "f1_macro": 0.8741744032836536,
+    "f1_weighted": 0.8758186651598052,
+    "per_class": {
+      "Non-disaster": {
+        "precision": 0.8172578303256586,
+        "recall": 0.9133055169216504,
+        "f1": 0.8626163108921729,
+        "support": 4314
+      },
+      "Disaster": {
+        "precision": 0.928598701794578,
+        "recall": 0.8466492602262837,
+        "f1": 0.8857324956751343,
+        "support": 5745
+      }
+    },
+    "confusion_matrix": [
+      [
+        3940,
+        374
+      ],
+      [
+        881,
+        4864
+      ]
+    ],
+    "loss": 0.27027627825737,
+    "auc": 0.9580178260803223,
+    "precision": 0.9285987019538879,
+    "recall": 0.8466492891311646,
+    "n_train": 35205,
+    "n_val": 5030,
+    "n_test": 10059,
+    "num_epochs_run": 4,
+    "timing": {
+      "data_load_preprocess_seconds": 15.68,
+      "train_seconds": 401.04,
+      "test_inference_seconds": 15.206,
+      "inference_ms_per_sample": 1.512
+    }
+  },
+  "2": {
+    "accuracy": 0.9543740749359131,
+    "precision_macro": 0.9560613982876888,
+    "precision_weighted": 0.9543392413420101,
+    "recall_macro": 0.9547830031325519,
+    "recall_weighted": 0.9543740573152338,
+    "f1_macro": 0.9553562030903139,
+    "f1_weighted": 0.954284685355483,
+    "per_class": {
+      "Non-disaster": {
+        "precision": 0.9431361286616887,
+        "recall": 0.9229904440697021,
+        "f1": 0.9329545454545455,
+        "support": 1779
+      },
+      "Flood": {
+        "precision": 0.9750712250712251,
+        "recall": 0.9729921819474058,
+        "f1": 0.9740305940946282,
+        "support": 1407
+      },
+      "Earthquake": {
+        "precision": 0.9499768411301528,
+        "recall": 0.9683663833805477,
+        "f1": 0.9590834697217676,
+        "support": 2118
+      }
+    },
+    "confusion_matrix": [
+      [
+        1642,
+        31,
+        106
+      ],
+      [
+        36,
+        1369,
+        2
+      ],
+      [
+        63,
+        4,
+        2051
+      ]
+    ],
+    "loss": 0.13705483078956604,
+    "n_train": 18561,
+    "n_val": 2652,
+    "n_test": 5304,
+    "num_epochs_run": 4,
+    "timing": {
+      "data_load_preprocess_seconds": 8.73,
+      "train_seconds": 233.58,
+      "test_inference_seconds": 10.224,
+      "inference_ms_per_sample": 1.928
+    }
+  },
+  "3": {
+    "accuracy": 0.864051103591919,
+    "precision_macro": 0.8260393440866848,
+    "precision_weighted": 0.8714525555808182,
+    "recall_macro": 0.8689963228643329,
+    "recall_weighted": 0.8640510948905109,
+    "f1_macro": 0.8447994988578025,
+    "f1_weighted": 0.8651635998412697,
+    "per_class": {
+      "Other useful information": {
+        "precision": 0.941415313225058,
+        "recall": 0.8374613003095975,
+        "f1": 0.886400873839432,
+        "support": 1938
+      },
+      "Donations and volunteering": {
+        "precision": 0.8593939393939394,
+        "recall": 0.8552472858866104,
+        "f1": 0.8573155985489722,
+        "support": 829
+      },
+      "Sympathy and support": {
+        "precision": 0.8209806157354618,
+        "recall": 0.9290322580645162,
+        "f1": 0.8716707021791767,
+        "support": 775
+      },
+      "Food and Medicine": {
+        "precision": 0.7950310559006211,
+        "recall": 0.8966725043782837,
+        "f1": 0.842798353909465,
+        "support": 571
+      },
+      "Infrastructure and utilities": {
+        "precision": 0.7133757961783439,
+        "recall": 0.8265682656826568,
+        "f1": 0.7658119658119659,
+        "support": 271
+      }
+    },
+    "confusion_matrix": [
+      [
+        1623,
+        101,
+        93,
+        69,
+        52
+      ],
+      [
+        53,
+        709,
+        24,
+        32,
+        11
+      ],
+      [
+        18,
+        7,
+        720,
+        15,
+        15
+      ],
+      [
+        15,
+        5,
+        27,
+        512,
+        12
+      ],
+      [
+        15,
+        3,
+        13,
+        16,
+        224
+      ]
+    ],
+    "loss": 0.36015182733535767,
+    "n_train": 15343,
+    "n_val": 2192,
+    "n_test": 4384,
+    "num_epochs_run": 5,
+    "timing": {
+      "data_load_preprocess_seconds": 12.07,
+      "train_seconds": 317.86,
+      "test_inference_seconds": 8.287,
+      "inference_ms_per_sample": 1.89
+    }
+  }
+}

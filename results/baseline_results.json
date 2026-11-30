@@ -1,0 +1,242 @@
+{
+  "task1": {
+    "accuracy": 0.8810020876826722,
+    "precision_macro": 0.8776545391209415,
+    "precision_weighted": 0.88259813250777,
+    "recall_macro": 0.8818784793210762,
+    "recall_weighted": 0.8810020876826722,
+    "f1_macro": 0.8792841108082041,
+    "f1_weighted": 0.8813327982310073,
+    "per_class": {
+      "Non-disaster": {
+        "precision": 0.8429042904290429,
+        "recall": 0.8880389429763561,
+        "f1": 0.864883169657975,
+        "support": 4314.0
+      },
+      "Disaster": {
+        "precision": 0.9124047878128401,
+        "recall": 0.8757180156657963,
+        "f1": 0.8936850519584333,
+        "support": 5745.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3831,
+        483
+      ],
+      [
+        714,
+        5031
+      ]
+    ],
+    "cv_f1_macro_mean": 0.8751838032586148,
+    "cv_f1_macro_std": 0.006263671239563829,
+    "cv_f1_macro_folds": [
+      0.8832808527696023,
+      0.8654038002715787,
+      0.8803254583978987,
+      0.8723276668200781,
+      0.8745812380339164
+    ],
+    "n_train": 40235,
+    "n_test": 10059,
+    "timing": {
+      "data_load_preprocess_seconds": 20.97,
+      "cv_seconds": 5.47,
+      "fit_seconds": 4.92,
+      "test_inference_seconds": 0.406,
+      "inference_ms_per_sample": 0.04
+    }
+  },
+  "task2": {
+    "accuracy": 0.9547511312217195,
+    "precision_macro": 0.9565022662762331,
+    "precision_weighted": 0.9547624712590846,
+    "recall_macro": 0.9555671650607472,
+    "recall_weighted": 0.9547511312217195,
+    "f1_macro": 0.9560246784415073,
+    "f1_weighted": 0.954746427697091,
+    "per_class": {
+      "Non-disaster": {
+        "precision": 0.9345002823263693,
+        "recall": 0.9302979201798763,
+        "f1": 0.9323943661971831,
+        "support": 1779.0
+      },
+      "Flood": {
+        "precision": 0.9799713876967096,
+        "recall": 0.9737029140014215,
+        "f1": 0.9768270944741533,
+        "support": 1407.0
+      },
+      "Earthquake": {
+        "precision": 0.9550351288056206,
+        "recall": 0.9627006610009443,
+        "f1": 0.958852574653186,
+        "support": 2118.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1655,
+        28,
+        96
+      ],
+      [
+        37,
+        1370,
+        0
+      ],
+      [
+        79,
+        0,
+        2039
+      ]
+    ],
+    "cv_f1_macro_mean": 0.9565592029184453,
+    "cv_f1_macro_std": 0.002678413277233959,
+    "cv_f1_macro_folds": [
+      0.9579127062020939,
+      0.9587890606803243,
+      0.9586991275583202,
+      0.9516841084797844,
+      0.9557110116717035
+    ],
+    "n_train": 21213,
+    "n_test": 5304,
+    "timing": {
+      "data_load_preprocess_seconds": 7.94,
+      "cv_seconds": 4.25,
+      "fit_seconds": 5.15,
+      "test_inference_seconds": 0.245,
+      "inference_ms_per_sample": 0.046
+    }
+  },
+  "task3": {
+    "accuracy": 0.8797901459854015,
+    "precision_macro": 0.8512993244142635,
+    "precision_weighted": 0.882527753050932,
+    "recall_macro": 0.8790648945574702,
+    "recall_weighted": 0.8797901459854015,
+    "f1_macro": 0.8642485095506339,
+    "f1_weighted": 0.8804125474273972,
+    "per_class": {
+      "Other useful information": {
+        "precision": 0.9246838922484881,
+        "recall": 0.8679050567595459,
+        "f1": 0.8953952621772691,
+        "support": 1938.0
+      },
+      "Donations and volunteering": {
+        "precision": 0.8418013856812933,
+        "recall": 0.879372738238842,
+        "f1": 0.8601769911504424,
+        "support": 829.0
+      },
+      "Sympathy and support": {
+        "precision": 0.8973384030418251,
+        "recall": 0.9135483870967742,
+        "f1": 0.9053708439897699,
+        "support": 775.0
+      },
+      "Food and Medicine": {
+        "precision": 0.8401976935749588,
+        "recall": 0.8931698774080561,
+        "f1": 0.865874363327674,
+        "support": 571.0
+      },
+      "Infrastructure and utilities": {
+        "precision": 0.7524752475247525,
+        "recall": 0.8413284132841329,
+        "f1": 0.794425087108014,
+        "support": 271.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1682,
+        110,
+        50,
+        53,
+        43
+      ],
+      [
+        59,
+        729,
+        11,
+        19,
+        11
+      ],
+      [
+        33,
+        11,
+        708,
+        12,
+        11
+      ],
+      [
+        29,
+        9,
+        13,
+        510,
+        10
+      ],
+      [
+        16,
+        7,
+        7,
+        13,
+        228
+      ]
+    ],
+    "cv_f1_macro_mean": 0.8716433559350433,
+    "cv_f1_macro_std": 0.007896573511141198,
+    "cv_f1_macro_folds": [
+      0.8762887039069905,
+      0.8761319037955617,
+      0.8775550248571433,
+      0.8563128623831842,
+      0.8719282847323371
+    ],
+    "n_train": 17535,
+    "n_test": 4384,
+    "timing": {
+      "data_load_preprocess_seconds": 6.9,
+      "cv_seconds": 3.88,
+      "fit_seconds": 10.84,
+      "test_inference_seconds": 0.184,
+      "inference_ms_per_sample": 0.042
+    }
+  },
+  "comparison": [
+    {
+      "Task": "Task 1 (disaster_detection)",
+      "Accuracy": "0.8810",
+      "Precision (Macro)": "0.8777",
+      "Recall (Macro)": "0.8819",
+      "F1 (Macro)": "0.8793",
+      "F1 (Weighted)": "0.8813",
+      "CV F1 (Macro)": "0.8752 \u00b1 0.0063"
+    },
+    {
+      "Task": "Task 2 (disaster_type)",
+      "Accuracy": "0.9548",
+      "Precision (Macro)": "0.9565",
+      "Recall (Macro)": "0.9556",
+      "F1 (Macro)": "0.9560",
+      "F1 (Weighted)": "0.9547",
+      "CV F1 (Macro)": "0.9566 \u00b1 0.0027"
+    },
+    {
+      "Task": "Task 3 (humanitarian_support)",
+      "Accuracy": "0.8798",
+      "Precision (Macro)": "0.8513",
+      "Recall (Macro)": "0.8791",
+      "F1 (Macro)": "0.8642",
+      "F1 (Weighted)": "0.8804",
+      "CV F1 (Macro)": "0.8716 \u00b1 0.0079"
+    }
+  ]
+}

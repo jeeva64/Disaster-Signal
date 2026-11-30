@@ -1,0 +1,64 @@
+{
+  "accuracy": 0.9547511312217195,
+  "precision_macro": 0.9565022662762331,
+  "precision_weighted": 0.9547624712590846,
+  "recall_macro": 0.9555671650607472,
+  "recall_weighted": 0.9547511312217195,
+  "f1_macro": 0.9560246784415073,
+  "f1_weighted": 0.954746427697091,
+  "per_class": {
+    "Non-disaster": {
+      "precision": 0.9345002823263693,
+      "recall": 0.9302979201798763,
+      "f1": 0.9323943661971831,
+      "support": 1779.0
+    },
+    "Flood": {
+      "precision": 0.9799713876967096,
+      "recall": 0.9737029140014215,
+      "f1": 0.9768270944741533,
+      "support": 1407.0
+    },
+    "Earthquake": {
+      "precision": 0.9550351288056206,
+      "recall": 0.9627006610009443,
+      "f1": 0.958852574653186,
+      "support": 2118.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1655,
+      28,
+      96
+    ],
+    [
+      37,
+      1370,
+      0
+    ],
+    [
+      79,
+      0,
+      2039
+    ]
+  ],
+  "cv_f1_macro_mean": 0.9565592029184453,
+  "cv_f1_macro_std": 0.002678413277233959,
+  "cv_f1_macro_folds": [
+    0.9579127062020939,
+    0.9587890606803243,
+    0.9586991275583202,
+    0.9516841084797844,
+    0.9557110116717035
+  ],
+  "n_train": 21213,
+  "n_test": 5304,
+  "timing": {
+    "data_load_preprocess_seconds": 7.94,
+    "cv_seconds": 4.25,
+    "fit_seconds": 5.15,
+    "test_inference_seconds": 0.245,
+    "inference_ms_per_sample": 0.046
+  }
+}
